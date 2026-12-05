@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:11:08Z",
+  "updated_at": "2026-12-05T15:50:38Z",
   "releases": [
     {
       "tag": "v1.8.0",
@@ -47,7 +47,7 @@
     {
       "tag": "v1.13.0",
       "published": "2026-05-14T18:33:30Z",
-      "total": 3,
+      "total": 4,
       "update_checks": 44,
       "assets": [
         {
@@ -72,7 +72,7 @@
         },
         {
           "name": "Klaudex_1.13.0_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -90,7 +90,7 @@
     {
       "tag": "v1.12.0",
       "published": "2026-05-13T11:53:25Z",
-      "total": 3,
+      "total": 4,
       "update_checks": 36,
       "assets": [
         {
@@ -115,7 +115,7 @@
         },
         {
           "name": "Klaudex_1.12.0_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -133,7 +133,7 @@
     {
       "tag": "v1.11.0",
       "published": "2026-05-13T09:24:45Z",
-      "total": 2,
+      "total": 3,
       "update_checks": 6,
       "assets": [
         {
@@ -158,7 +158,7 @@
         },
         {
           "name": "Klaudex_1.11.0_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -176,7 +176,7 @@
     {
       "tag": "v1.10.1",
       "published": "2026-05-13T08:48:16Z",
-      "total": 2,
+      "total": 3,
       "update_checks": 7,
       "assets": [
         {
@@ -201,7 +201,7 @@
         },
         {
           "name": "Klaudex_1.10.1_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -219,7 +219,7 @@
     {
       "tag": "v1.10.0",
       "published": "2026-05-13T06:04:40Z",
-      "total": 2,
+      "total": 3,
       "update_checks": 6,
       "assets": [
         {
@@ -244,7 +244,7 @@
         },
         {
           "name": "Klaudex_1.10.0_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -262,7 +262,7 @@
     {
       "tag": "v1.9.0",
       "published": "2026-05-13T06:00:51Z",
-      "total": 2,
+      "total": 3,
       "update_checks": 0,
       "assets": [
         {
@@ -287,7 +287,7 @@
         },
         {
           "name": "Klaudex_1.9.0_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -305,7 +305,7 @@
     {
       "tag": "v1.8.1",
       "published": "2026-05-13T04:08:24Z",
-      "total": 2,
+      "total": 3,
       "update_checks": 9,
       "assets": [
         {
@@ -330,7 +330,7 @@
         },
         {
           "name": "Klaudex_1.8.1_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -348,7 +348,7 @@
     {
       "tag": "v1.8.0",
       "published": "2026-05-13T03:33:56Z",
-      "total": 4,
+      "total": 5,
       "update_checks": 0,
       "assets": [
         {
@@ -373,7 +373,7 @@
         },
         {
           "name": "Klaudex_1.8.0_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -391,7 +391,7 @@
     {
       "tag": "v1.6.0",
       "published": "2026-05-12T19:57:59Z",
-      "total": 1,
+      "total": 2,
       "update_checks": 1,
       "assets": [
         {
@@ -416,7 +416,7 @@
         },
         {
           "name": "Klaudex_1.6.0_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -434,7 +434,7 @@
     {
       "tag": "v1.0.1",
       "published": "2026-05-12T04:12:01Z",
-      "total": 2,
+      "total": 3,
       "update_checks": 17,
       "assets": [
         {
@@ -459,7 +459,7 @@
         },
         {
           "name": "Klaudex_1.0.1_x64-setup.exe",
-          "downloads": 0,
+          "downloads": 1,
           "platform": "windows"
         },
         {
@@ -509,10 +509,10 @@
     }
   ],
   "totals": {
-    "all": 24,
+    "all": 34,
     "update_checks": 129,
     "macos": 23,
-    "windows": 0,
+    "windows": 10,
     "linux": 1
   },
   "homebrew_tap": null
